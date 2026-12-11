@@ -12,6 +12,8 @@ const WishlistPage = lazy(() => import('./pages/WishlistPage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
 const FaqPage = lazy(() => import('./pages/FaqPage'));
+const KitsPage = lazy(() => import('./pages/KitsPage'));
+const GuidePage = lazy(() => import('./pages/GuidePage'));
 const ShippingPage = lazy(() => import('./pages/ShippingPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
@@ -39,6 +41,8 @@ export function App() {
           <Route path="about" element={<AboutPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="faq" element={<FaqPage />} />
+          <Route path="kits" element={<KitsPage />} />
+          <Route path="guide" element={<GuidePage />} />
           <Route path="shipping-returns" element={<ShippingPage />} />
           <Route path="privacy" element={<PrivacyPage />} />
           <Route path="terms" element={<TermsPage />} />

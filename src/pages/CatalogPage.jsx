@@ -194,7 +194,7 @@ export function CatalogPage() {
               </button>
             }
           >
-            Try a shorter search, a different spelling, or one of the seven categories.
+            Try a shorter search, a different spelling, or one of the eight categories.
           </EmptyState>
         )}
       </div>

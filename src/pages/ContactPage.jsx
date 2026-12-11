@@ -123,6 +123,7 @@ export function ContactPage() {
                   name="name"
                   type="text"
                   autoComplete="name"
+                  placeholder="Jordan Reyes"
                   aria-invalid={Boolean(errors.name)}
                   aria-describedby={errors.name ? 'name-error' : undefined}
                 />
@@ -140,6 +141,7 @@ export function ContactPage() {
                   name="email"
                   type="email"
                   autoComplete="email"
+                  placeholder="you@clinic.com"
                   aria-invalid={Boolean(errors.email)}
                   aria-describedby={errors.email ? 'email-error' : undefined}
                 />
@@ -184,6 +186,7 @@ export function ContactPage() {
                   id="message"
                   name="message"
                   rows={5}
+                  placeholder="What do you need, how many, and by when?"
                   defaultValue={product ? `Hi, I’d like a quote for “${product}”. ` : ''}
                   aria-invalid={Boolean(errors.message)}
                   aria-describedby={errors.message ? 'message-error' : undefined}

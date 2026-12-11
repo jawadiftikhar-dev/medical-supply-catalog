@@ -9,7 +9,7 @@ import { collectionLd } from '../lib/structuredData';
 const byCategory = (slug) => products.filter((product) => product.category === slug);
 
 export function CategoriesPage() {
-  const lede = 'Seven categories, one index. Open a door to see every supply filed behind it.';
+  const lede = 'Eight categories, one index. Open a door to see every supply filed behind it.';
 
   return (
     <>
@@ -20,7 +20,7 @@ export function CategoriesPage() {
         jsonLd={collectionLd('Supply categories', lede, '/categories')}
       />
 
-      <PageHead index="§ 02 · Index of categories" title="Seven doors into the catalog" lede={lede} />
+      <PageHead index="§ 02 · Index of categories" title="Eight doors into the catalog" lede={lede} />
 
       <div className="shell category-grid">
         {categories.map((category, index) => {

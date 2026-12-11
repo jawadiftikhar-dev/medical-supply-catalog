@@ -2,6 +2,7 @@
 export const primaryNav = [
   { to: '/catalog', label: 'Catalog' },
   { to: '/categories', label: 'Categories' },
+  { to: '/kits', label: 'Kits' },
   { to: '/about', label: 'About' },
   { to: '/faq', label: 'FAQ' },
   { to: '/contact', label: 'Contact' },
@@ -13,6 +14,7 @@ export const footerNav = [
     links: [
       { to: '/catalog', label: 'All supplies' },
       { to: '/categories', label: 'Categories' },
+      { to: '/kits', label: 'Starter kits' },
       { to: '/wishlist', label: 'Wishlist' },
     ],
   },
@@ -22,6 +24,7 @@ export const footerNav = [
       { to: '/about', label: 'About' },
       { to: '/contact', label: 'Contact' },
       { to: '/faq', label: 'FAQ' },
+      { to: '/guide', label: 'Ordering guide' },
     ],
   },
   {

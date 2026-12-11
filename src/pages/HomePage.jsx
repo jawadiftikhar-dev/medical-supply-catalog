@@ -8,6 +8,7 @@ import { SectionHead } from '../components/SectionHead';
 import { Seo } from '../components/Seo';
 import { categories } from '../data/categories';
 import { allFaqs } from '../data/faqs';
+import { kitProducts, kitTotal, kits } from '../data/kits';
 import { products } from '../data/products';
 import { site } from '../data/site';
 import { formatPrice } from '../lib/format';
@@ -53,6 +54,25 @@ const highlights = [
   },
 ];
 
+const orderSteps = [
+  {
+    title: 'Request',
+    body: 'Send the list, or build it in the catalog. One form covers product questions and clinic-sized quotes.',
+  },
+  {
+    title: 'Verify',
+    body: 'Every SKU is checked against the index - pack size, documentation, and stock - before anything is packed.',
+  },
+  {
+    title: 'Pack',
+    body: 'Boxes are packed by the supply desk, not a distant warehouse, and labeled with what is inside.',
+  },
+  {
+    title: 'Deliver',
+    body: 'Same-day dispatch before 2pm ET, with tracking that actually updates along the way.',
+  },
+];
+
 export function HomePage() {
   const trackRef = useRef(null);
 
@@ -70,17 +90,6 @@ export function HomePage() {
       <Seo path="/" jsonLd={homePageLd()} />
 
       <section className="hero" aria-labelledby="hero-title">
-        <div className="hero__media" aria-hidden="true">
-          <div className="hero__card">
-            <span className="hero__card-price mono">{formatPrice(heroProduct.price)}</span>
-            <ProductImage product={heroProduct} eager sizes="(min-width: 1024px) 30vw, 80vw" />
-            <div className="hero__card-caption">
-              <span className="hero__card-name">{heroProduct.name}</span>
-              <span className="hero__card-sku">{heroProduct.sku}</span>
-            </div>
-          </div>
-        </div>
-
         <div className="shell hero__inner">
           <div className="hero__top">
             <div className="hero__copy">
@@ -114,25 +123,36 @@ export function HomePage() {
               </p>
             </div>
 
-            <ul className="hero__stats">
-              <li>
-                <strong>{products.length}</strong>
-                <span>Supplies indexed</span>
-              </li>
-              <li>
-                <strong>{categories.length}</strong>
-                <span>Supply categories</span>
-              </li>
-              <li>
-                <strong>${site.freeShippingThreshold}</strong>
-                <span>Free shipping from</span>
-              </li>
-              <li>
-                <strong>30</strong>
-                <span>Day returns</span>
-              </li>
-            </ul>
+            <div className="hero__media" aria-hidden="true">
+              <div className="hero__card">
+                <span className="hero__card-price mono">{formatPrice(heroProduct.price)}</span>
+                <ProductImage product={heroProduct} eager sizes="(min-width: 1024px) 30vw, 80vw" />
+                <div className="hero__card-caption">
+                  <span className="hero__card-name">{heroProduct.name}</span>
+                  <span className="hero__card-sku">{heroProduct.sku}</span>
+                </div>
+              </div>
+            </div>
           </div>
+
+          <ul className="hero__stats">
+            <li>
+              <strong>{products.length}</strong>
+              <span>Supplies indexed</span>
+            </li>
+            <li>
+              <strong>{categories.length}</strong>
+              <span>Supply categories</span>
+            </li>
+            <li>
+              <strong>${site.freeShippingThreshold}</strong>
+              <span>Free shipping from</span>
+            </li>
+            <li>
+              <strong>30</strong>
+              <span>Day returns</span>
+            </li>
+          </ul>
 
           <div className="hero__bottom">
             <p className="hero__note">
@@ -303,16 +323,93 @@ export function HomePage() {
           lede="Six essentials, chosen across the index."
           link={{ to: '/catalog', label: 'All supplies' }}
         />
-        <div className="product-grid">
+        <div className="product-grid product-grid--featured">
           {featured.map((product) => (
-            <ProductCard key={product.slug} product={product} />
+            <ProductCard key={product.slug} product={product} variant="featured" />
           ))}
+        </div>
+      </section>
+
+      <section className="section shell" aria-labelledby="kits-title">
+        <div className="kits-head">
+          <div>
+            <p className="mono-label">§ 05 · Starter kits</p>
+            <h2 className="kits-head__title" id="kits-title">
+              Start with a kit, add as you grow.
+            </h2>
+            <p className="kits-head__lede">
+              Small, sensible bundles assembled from the catalog - priced from the real
+              shelf, not a mystery box.
+            </p>
+          </div>
+          <Link className="btn btn--outline" to="/kits">
+            All four kits
+            <Icon name="arrow-right" size={15} />
+          </Link>
+        </div>
+
+        <div className="kit-grid">
+          {kits.slice(0, 3).map((kit, index) => {
+            const items = kitProducts(kit);
+            return (
+              <article className={`kit-card kit-card--${kit.accent}`} key={kit.slug}>
+                <div className="kit-card__top">
+                  <span className="kit-card__index mono">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="kit-card__count mono">{items.length} items</span>
+                </div>
+                <h3 className="kit-card__name">{kit.name}</h3>
+                <p className="kit-card__note">{kit.note}</p>
+                <ul className="kit-card__items">
+                  {items.slice(0, 3).map((product) => (
+                    <li key={product.slug}>{product.name}</li>
+                  ))}
+                  {items.length > 3 && <li className="kit-card__more">and {items.length - 3} more</li>}
+                </ul>
+                <div className="kit-card__foot">
+                  <span className="kit-card__total">{formatPrice(kitTotal(kit))}</span>
+                  <Link to={`/kits#${kit.slug}`} className="text-link">
+                    See the kit
+                    <Icon name="arrow-right" size={15} />
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="section shell" aria-labelledby="process-title">
+        <div className="process">
+          <div className="process__head">
+            <p className="mono-label">§ 06 · How it moves</p>
+            <h2 className="process__title" id="process-title">
+              From request to doorstep in four steps.
+            </h2>
+          </div>
+          <ol className="process__list">
+            {orderSteps.map((step, index) => (
+              <li className="process__step" key={step.title}>
+                <span className="process__num mono">{String(index + 1).padStart(2, '0')}</span>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="process__foot">
+            <p>In-stock orders placed before 2pm ET leave the same day.</p>
+            <Link className="btn btn--inverse" to="/shipping-returns">
+              Shipping &amp; returns
+              <Icon name="arrow-right" size={15} />
+            </Link>
+          </div>
         </div>
       </section>
 
       <section className="section shell">
         <div className="statement">
-          <p className="mono-label">§ 05 · Why the catalog</p>
+          <p className="mono-label">§ 07 · Why the catalog</p>
           <p className="statement__text">
             Care moves fast. The supplies behind it shouldn’t <em>slow anyone down</em>.
           </p>
@@ -330,7 +427,7 @@ export function HomePage() {
       <section className="section shell">
         <div className="split">
           <SectionHead
-            index="§ 06 · Questions"
+            index="§ 08 · Questions"
             title="Before you order"
             lede="Short answers to the three things people ask most."
             link={{ to: '/faq', label: 'All questions' }}

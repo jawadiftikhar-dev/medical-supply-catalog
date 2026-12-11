@@ -37,8 +37,7 @@ const steps = [
 ];
 
 export function AboutPage() {
-  const lede =
-    'Medical Supply Catalog is a curated index of clinical supplies: 30 SKUs across 7 categories, documented like specimens and shipped like essentials.';
+  const lede = `Medical Supply Catalog is a curated index of clinical supplies: ${products.length} SKUs across ${categories.length} categories, documented like specimens and shipped like essentials.`;
 
   return (
     <>

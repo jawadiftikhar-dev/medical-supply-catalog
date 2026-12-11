@@ -5,11 +5,11 @@ import { categoryBySlug } from '../data/categories';
 import { formatPrice } from '../lib/format';
 
 /** Catalog card: image plate, specimen label, name, price, wishlist toggle. */
-export function ProductCard({ product, eager = false }) {
+export function ProductCard({ product, eager = false, variant }) {
   const category = categoryBySlug[product.category];
 
   return (
-    <article className="product-card">
+    <article className={`product-card${variant ? ` product-card--${variant}` : ''}`}>
       <div className="product-card__media">
         <Link to={`/product/${product.slug}`} tabIndex={-1} aria-hidden="true" className="product-card__image-link">
           <ProductImage

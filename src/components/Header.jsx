@@ -7,6 +7,11 @@ import { primaryNav } from '../data/navigation';
 import { site } from '../data/site';
 import { useWishlist } from '../hooks/useWishlist';
 
+/**
+ * Two-tier index header: a dark utility rail with desk status and direct
+ * links, over a light navigation bar. The rail is desktop-only; on smaller
+ * screens the download link moves into the action cluster.
+ */
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const menuButtonRef = useRef(null);
@@ -16,6 +21,30 @@ export function Header() {
 
   return (
     <header className="site-header">
+      <div className="header-rail">
+        <div className="header-rail__inner">
+          <p className="header-rail__status">
+            <span className="header-rail__dot" aria-hidden="true" />
+            Supply desk · Mon–Sat
+          </p>
+          <div className="header-rail__links">
+            <a
+              href={site.repo}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="header-rail__link"
+            >
+              <Icon name="download" size={13} />
+              Download source
+            </a>
+            <a href={site.phoneHref} className="header-rail__link">
+              {site.phone}
+            </a>
+            <span className="header-rail__place">Boston, MA</span>
+          </div>
+        </div>
+      </div>
+
       <div className="header-bar">
         <div className="header-bar__inner">
           <div className="header-bar__lead">

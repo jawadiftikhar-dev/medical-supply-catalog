@@ -203,7 +203,7 @@ export const products = [
     "description": "Stainless steel operating scissors for cutting dressings and sutures.",
     "packSize": "Straight, 5.5 inch",
     "sku": "MSC-INS-01",
-    "featured": false,
+    "featured": true,
     "image": "/images/products/surgical-scissors"
   },
   {
@@ -299,7 +299,7 @@ export const products = [
     "description": "Alcohol-based sanitizer with pump dispenser and moisturizer.",
     "packSize": "8 oz",
     "sku": "MSC-HYG-01",
-    "featured": false,
+    "featured": true,
     "image": "/images/products/hand-sanitizer-gel-70"
   },
   {
