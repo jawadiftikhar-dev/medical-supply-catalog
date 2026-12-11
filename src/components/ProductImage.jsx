@@ -1,6 +1,8 @@
 /**
  * Responsive product image: two widths of WebP with intrinsic dimensions so
- * the layout never shifts while images load.
+ * the layout never shifts while images load. Paths come from the data as
+ * root-absolute ("/images/..."), so the Vite base is prefixed here to keep
+ * them working when the site is hosted under a subpath (GitHub Pages).
  */
 export function ProductImage({
   product,
@@ -9,10 +11,13 @@ export function ProductImage({
   eager = false,
   className = '',
 }) {
+  const base = import.meta.env.BASE_URL;
+  const path = `${base}${String(product.image).replace(/^\//, '')}`;
+
   return (
     <img
-      src={`${product.image}-960.webp`}
-      srcSet={`${product.image}-480.webp 480w, ${product.image}-960.webp 960w`}
+      src={`${path}-960.webp`}
+      srcSet={`${path}-480.webp 480w, ${path}-960.webp 960w`}
       sizes={sizes}
       alt={alt}
       width={960}
