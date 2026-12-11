@@ -2,12 +2,79 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>medical-supply-catalog</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Medical Supply Catalog · Clinical supplies, cataloged with care</title>
+    <meta
+      name="description"
+      content="A curated catalog of exam-room essentials, diagnostics, wound care, injection supplies, instruments, emergency gear, and hygiene products for clinics, practitioners, and home care. A free, open-source React storefront you can download and customize."
+    />
+    <meta name="author" content="Jawad Iftikhar" />
+    <meta
+      name="keywords"
+      content="medical supply catalog, medical supplies, free website template, open source website template, react storefront template, vite, healthcare website, medical ecommerce, download website source code"
+    />
+    <link rel="canonical" href="https://jawadiftikhar-dev.github.io/medical-supply-catalog/" />
+    <meta property="og:site_name" content="Medical Supply Catalog" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Medical Supply Catalog · Clinical supplies, cataloged with care" />
+    <meta
+      property="og:description"
+      content="A curated catalog of clinical supplies for clinics, practitioners, and home care."
+    />
+    <meta property="og:url" content="https://jawadiftikhar-dev.github.io/medical-supply-catalog/" />
+    <meta property="og:image" content="https://jawadiftikhar-dev.github.io/medical-supply-catalog/og-image.png" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Medical Supply Catalog" />
+    <meta
+      name="twitter:description"
+      content="Clinical supplies, cataloged with care. A free, open-source React storefront - browse 30 supplies across 8 categories."
+    />
+    <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/medical-supply-catalog/og-image.png" />
+    <script>
+      // Restores the intended path after the static-host 404 redirect.
+      (function () {
+        try {
+          var target = sessionStorage.getItem('spa:redirect');
+          if (target) {
+            sessionStorage.removeItem('spa:redirect');
+            history.replaceState(null, '', target);
+          }
+        } catch (error) {
+          /* storage unavailable: keep the default route */
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>Medical Supply Catalog</h1>
+      <p>
+        Clinical supplies, cataloged with care. This catalog needs JavaScript for search,
+        filtering, and the wishlist. You can still reach our main pages directly:
+      </p>
+      <ul>
+        <li><a href="/catalog">Browse the catalog</a></li>
+        <li><a href="/categories">Categories</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </noscript>
+    <!-- Static form so Netlify can detect the contact form fields at deploy time. -->
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" />
+      <input name="topic" />
+      <textarea name="message"></textarea>
+      <input name="product" />
+    </form>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

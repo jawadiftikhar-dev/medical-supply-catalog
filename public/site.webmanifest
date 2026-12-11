@@ -1,0 +1,17 @@
+{
+  "name": "Medical Supply Catalog",
+  "short_name": "MSC",
+  "description": "A curated catalog of clinical supplies for clinics, practitioners, and home care.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#111a18",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
