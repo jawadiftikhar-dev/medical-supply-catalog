@@ -111,6 +111,8 @@
   text-align: left;
   border-top: 1px solid rgba(18, 19, 22, 0.18);
   padding-top: clamp(0.875rem, 1.6vw, 1.25rem);
+  border-bottom: 1px solid rgba(18, 19, 22, 0.18);
+  padding-bottom: clamp(0.875rem, 1.6vw, 1.25rem);
 }
 
 .hero__stats li {
