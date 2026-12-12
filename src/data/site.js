@@ -10,7 +10,7 @@ export const site = {
   description:
     'A curated catalog of exam-room essentials, diagnostics, wound care, injection supplies, instruments, emergency gear, and hygiene products for clinics, practitioners, and home care.',
   url: 'https://jawadiftikhar-dev.github.io/medical-supply-catalog/',
-  locale: 'en_US',
+  locale: 'en_PK',
   author: {
     name: 'Jawad Iftikhar',
     url: 'https://www.jawadiftikhar.com',
@@ -20,20 +20,20 @@ export const site = {
     whatsapp: '+923076987496',
     whatsappUrl: 'https://wa.me/923076987496',
   },
-  email: 'supply@medicalsupplycatalog.com',
-  phone: '+1 (800) 555-0142',
-  phoneHref: 'tel:+18005550142',
+  email: 'hello@jawadiftikhar.com',
+  phone: '+92 307 6987496',
+  phoneHref: 'tel:+923076987496',
   address: {
-    line1: '48 Harbor Street, Suite 210',
-    city: 'Boston',
-    region: 'MA',
-    postalCode: '02110',
-    country: 'United States',
+    line1: 'Supply desk',
+    city: 'Lahore',
+    region: 'Punjab',
+    postalCode: '54000',
+    country: 'Pakistan',
   },
-  hours: 'Monday–Saturday, 8am–6pm ET',
+  hours: 'Monday–Saturday, 9am–6pm PKT',
   founded: 2019,
   repo: 'https://github.com/jawadiftikhar-dev/medical-supply-catalog',
-  freeShippingThreshold: 75,
+  freeShippingThreshold: 20000,
 };
 
 export default site;

@@ -40,7 +40,9 @@ export function Header() {
             <a href={site.phoneHref} className="header-rail__link">
               {site.phone}
             </a>
-            <span className="header-rail__place">Boston, MA</span>
+            <span className="header-rail__place">
+              {site.address.city}, {site.address.country}
+            </span>
           </div>
         </div>
       </div>
@@ -48,7 +50,7 @@ export function Header() {
       <div className="header-bar">
         <div className="header-bar__inner">
           <div className="header-bar__lead">
-            <Logo />
+            <Logo compact />
           </div>
 
           <nav className="primary-nav" aria-label="Primary">

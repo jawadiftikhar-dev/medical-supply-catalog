@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { PageHead } from '../components/PageHead';
 import { Seo } from '../components/Seo';
 import { site } from '../data/site';
+import { formatPrice } from '../lib/format';
 
 export function ShippingPage() {
   const lede = 'How supplies leave the warehouse, how fast they arrive, and how returns work.';
@@ -26,25 +27,28 @@ export function ShippingPage() {
               </thead>
               <tbody>
                 <tr>
-                  <th scope="row">Ground (contiguous US)</th>
+                  <th scope="row">Nationwide ground</th>
                   <td>2–5 business days</td>
-                  <td>Free over ${site.freeShippingThreshold}, otherwise $8.95</td>
+                  <td>
+                    Free over {formatPrice(site.freeShippingThreshold)}, otherwise{' '}
+                    {formatPrice(500)}
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">Expedited</th>
                   <td>1–2 business days</td>
-                  <td>$19.95</td>
+                  <td>{formatPrice(1200)}</td>
                 </tr>
                 <tr>
-                  <th scope="row">Same day (Boston metro)</th>
-                  <td>Order by 11am ET</td>
-                  <td>$29.95</td>
+                  <th scope="row">Same day (Lahore)</th>
+                  <td>Order by 11am PKT</td>
+                  <td>{formatPrice(1800)}</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Orders placed before 2pm ET on a business day ship the same day. Weekends and
+            Orders placed before 2pm PKT on a business day ship the same day. Weekends and
             holidays ship the next business day. Tracking is emailed the moment a label is
             created.
           </p>
@@ -63,7 +67,10 @@ export function ShippingPage() {
               order number. Refunds are issued to the original payment method within 5–7
               business days of inspection.
             </li>
-            <li>Return ground shipping is free for damaged or incorrect items, and $6.95 otherwise.</li>
+            <li>
+              Return shipping is free for damaged or incorrect items, and{' '}
+              {formatPrice(400)} otherwise.
+            </li>
           </ul>
         </section>
 
@@ -79,8 +86,8 @@ export function ShippingPage() {
         <section aria-labelledby="international">
           <h2 id="international">International orders</h2>
           <p>
-            We ship within the United States and its territories. For international
-            delivery, contact us about freight-forwarding options before ordering.
+            We ship across Pakistan. For delivery outside Pakistan, contact us about
+            freight-forwarding options before ordering.
           </p>
         </section>
 

@@ -24,7 +24,7 @@ const homeFaqs = [allFaqs[0], allFaqs[4], allFaqs[8]];
 const highlights = [
   {
     title: 'Same-day dispatch',
-    body: 'In-stock orders before 2pm ET leave the warehouse today.',
+    body: 'In-stock orders before 2pm PKT leave the warehouse today.',
     product: findProduct('tourniquet', 0),
   },
   {
@@ -38,7 +38,7 @@ const highlights = [
     product: findProduct('elastic-bandage', 2),
   },
   {
-    title: `Free shipping over $${site.freeShippingThreshold}`,
+    title: `Free shipping over ${formatPrice(site.freeShippingThreshold)}`,
     body: 'Ground shipping is complimentary on larger orders.',
     product: findProduct('hand-sanitizer-gel-70', 3),
   },
@@ -56,20 +56,24 @@ const highlights = [
 
 const orderSteps = [
   {
+    time: '09:00',
     title: 'Request',
     body: 'Send the list, or build it in the catalog. One form covers product questions and clinic-sized quotes.',
   },
   {
+    time: '13:00',
     title: 'Verify',
     body: 'Every SKU is checked against the index - pack size, documentation, and stock - before anything is packed.',
   },
   {
+    time: '16:00',
     title: 'Pack',
     body: 'Boxes are packed by the supply desk, not a distant warehouse, and labeled with what is inside.',
   },
   {
+    time: 'Day 1–4',
     title: 'Deliver',
-    body: 'Same-day dispatch before 2pm ET, with tracking that actually updates along the way.',
+    body: 'Same-day dispatch before 2pm PKT, with tracking that actually updates along the way.',
   },
 ];
 
@@ -145,7 +149,7 @@ export function HomePage() {
               <span>Supply categories</span>
             </li>
             <li>
-              <strong>${site.freeShippingThreshold}</strong>
+              <strong>{formatPrice(site.freeShippingThreshold)}</strong>
               <span>Free shipping from</span>
             </li>
             <li>
@@ -301,7 +305,7 @@ export function HomePage() {
               </li>
               <li>
                 <Icon name="check" size={16} />
-                Real people in Boston, not a chatbot
+                Real people in Lahore, not a chatbot
               </li>
             </ul>
             <div className="desk__actions">
@@ -381,24 +385,36 @@ export function HomePage() {
       </section>
 
       <section className="section shell" aria-labelledby="process-title">
-        <div className="process">
-          <div className="process__head">
-            <p className="mono-label">§ 06 · How it moves</p>
-            <h2 className="process__title" id="process-title">
-              From request to doorstep in four steps.
-            </h2>
+        <div className="dispatch">
+          <div className="dispatch__head">
+            <div>
+              <p className="mono-label">§ 06 · How it moves</p>
+              <h2 className="dispatch__title" id="process-title">
+                From request to doorstep.
+              </h2>
+            </div>
+            <p className="dispatch__note">
+              Four steps, one desk. Times are PKT - in-stock orders placed before 2pm
+              leave Lahore the same day.
+            </p>
           </div>
-          <ol className="process__list">
+          <ol className="dispatch__log">
             {orderSteps.map((step, index) => (
-              <li className="process__step" key={step.title}>
-                <span className="process__num mono">{String(index + 1).padStart(2, '0')}</span>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
+              <li className="dispatch__row" key={step.title}>
+                <span className="dispatch__time mono">{step.time}</span>
+                <span className="dispatch__marker" aria-hidden="true" />
+                <div className="dispatch__body">
+                  <h3>{step.title}</h3>
+                  <p>{step.body}</p>
+                </div>
+                <span className="dispatch__index mono" aria-hidden="true">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
               </li>
             ))}
           </ol>
-          <div className="process__foot">
-            <p>In-stock orders placed before 2pm ET leave the same day.</p>
+          <div className="dispatch__foot">
+            <p>A question before you order? The supply desk replies within one business day.</p>
             <Link className="btn btn--inverse" to="/shipping-returns">
               Shipping &amp; returns
               <Icon name="arrow-right" size={15} />

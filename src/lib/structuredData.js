@@ -15,7 +15,7 @@ const organization = {
     addressLocality: site.address.city,
     addressRegion: site.address.region,
     postalCode: site.address.postalCode,
-    addressCountry: 'US',
+    addressCountry: 'PK',
   },
 };
 
@@ -86,8 +86,8 @@ export function productLd(product, category) {
     offers: {
       '@type': 'Offer',
       url: absoluteUrl(`/product/${product.slug}`),
-      priceCurrency: 'USD',
-      price: product.price.toFixed(2),
+      priceCurrency: 'PKR',
+      price: String(product.price),
       availability: 'https://schema.org/InStock',
       seller: { '@type': 'Organization', name: site.name },
     },

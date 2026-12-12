@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Icon } from '../components/Icon';
 import { PageHead } from '../components/PageHead';
 import { Seo } from '../components/Seo';
+import { formatPrice } from '../lib/format';
 import { categories } from '../data/categories';
 import { products } from '../data/products';
 import { site } from '../data/site';
@@ -70,7 +71,7 @@ export function AboutPage() {
           </div>
           <div>
             <dt className="mono-label">Free shipping over</dt>
-            <dd>${site.freeShippingThreshold}</dd>
+            <dd>{formatPrice(site.freeShippingThreshold)}</dd>
           </div>
           <div>
             <dt className="mono-label">Return window</dt>

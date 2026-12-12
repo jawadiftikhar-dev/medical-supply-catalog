@@ -44,7 +44,7 @@ export function ProductPage() {
     },
     ...(product.packSize ? [{ label: 'Pack size', value: product.packSize }] : []),
     { label: 'Availability', value: 'In stock · ships same day' },
-    { label: 'Shipping', value: `Free ground over $${site.freeShippingThreshold}` },
+    { label: 'Shipping', value: `Free ground over ${formatPrice(site.freeShippingThreshold)}` },
     { label: 'Returns', value: '30 days, unopened items' },
   ];
 

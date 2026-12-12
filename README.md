@@ -136,6 +136,6 @@ I build premium, fully integrated websites and web apps: storefronts, dashboards
 
 ## Credits
 
-Designed and built by [Jawad Iftikhar](https://www.jawadiftikhar.com). Product data and images are illustrative demo content; contact details are fictional placeholders.
+Designed and built by [Jawad Iftikhar](https://www.jawadiftikhar.com). Product data is illustrative demo content; the contact details point to the real supply desk in Lahore, Pakistan.
 
-Released under the [MIT License](./LICENSE).
+The source code is released under the [MIT License](./LICENSE). The product images are generated artwork owned by this project and are **not** covered by the MIT license - see [`public/images/products/LICENSE.txt`](./public/images/products/LICENSE.txt).

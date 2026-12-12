@@ -1,0 +1,18 @@
+Product images - Medical Supply Catalog
+=======================================
+
+Copyright (c) 2026 Jawad Iftikhar. All rights reserved.
+
+Every product image in this directory was generated for Medical Supply Catalog
+with Recraft V4.1 Flash V2 and is the property of Jawad Iftikhar and the
+Medical Supply Catalog project. These images are NOT covered by the MIT license
+that applies to the source code of this project.
+
+You may not copy, redistribute, resell, or reuse these images outside this
+project without written permission.
+
+The original generated files are kept outside the deployed site, in
+assets/source-images, and scripts/process-images.py produces the 480w and 960w
+WebP versions used by the site.
+
+Contact: hello@jawadiftikhar.com - https://www.jawadiftikhar.com

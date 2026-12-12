@@ -36,7 +36,7 @@ export function TermsPage() {
         <section aria-labelledby="pricing">
           <h2 id="pricing">Pricing and availability</h2>
           <p>
-            Prices are in US dollars and may change without notice. If an item is mispriced
+            Prices are in Pakistani rupees (PKR) and may change without notice. If an item is mispriced
             or unavailable after an order, we cancel the affected line and contact you
             before charging anything.
           </p>
@@ -73,9 +73,9 @@ export function TermsPage() {
         <section aria-labelledby="law">
           <h2 id="law">Governing law</h2>
           <p>
-            These terms are governed by the laws of the Commonwealth of Massachusetts,
-            without regard to conflict-of-law rules. Disputes will be handled in the state
-            or federal courts located in Boston, Massachusetts.
+            These terms are governed by the laws of the Islamic Republic of Pakistan,
+            without regard to conflict-of-law rules. Disputes will be handled in the courts
+            located in Lahore, Punjab.
           </p>
         </section>
 

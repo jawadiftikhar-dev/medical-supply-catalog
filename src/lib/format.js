@@ -3,13 +3,12 @@
  */
 
 const priceFormatter = new Intl.NumberFormat('en-US', {
-  style: 'currency',
-  currency: 'USD',
+  maximumFractionDigits: 0,
 });
 
-/** Format a number as US dollars, e.g. 18.99 -> "$18.99". */
+/** Format a number as Pakistani rupees, e.g. 5300 -> "Rs 5,300". */
 export function formatPrice(value) {
-  return priceFormatter.format(value);
+  return `Rs ${priceFormatter.format(Math.round(value))}`;
 }
 
 /** "1 item" / "3 items", with a sensible automatic plural. */

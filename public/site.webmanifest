@@ -4,8 +4,8 @@
   "description": "A curated catalog of clinical supplies for clinics, practitioners, and home care.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#f4f6f5",
-  "theme_color": "#111a18",
+  "background_color": "#faf8f2",
+  "theme_color": "#16211c",
   "icons": [
     {
       "src": "favicon.svg",

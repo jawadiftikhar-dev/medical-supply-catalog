@@ -36,17 +36,17 @@ export const faqGroups = [
       {
         question: 'How fast do orders ship?',
         answer:
-          'In-stock orders placed before 2pm ET on a business day ship the same day. Ground delivery typically arrives in 2–5 business days, and expedited options are shown at checkout.',
+          'In-stock orders placed before 2pm PKT on a business day ship the same day. Ground delivery typically arrives in 2–5 business days, and expedited options are shown at checkout.',
       },
       {
         question: 'Is shipping free?',
         answer:
-          'Ground shipping is free on orders over $75 within the contiguous United States. Smaller orders ship at flat-rate ground pricing calculated at checkout.',
+          'Ground shipping is free on orders over Rs 20,000 within Pakistan. Smaller orders ship at flat-rate ground pricing calculated at checkout.',
       },
       {
         question: 'Do you ship internationally?',
         answer:
-          'We currently ship within the United States and its territories. International customers should contact us about freight-forwarding options.',
+          'We currently ship across Pakistan. International customers should contact us about freight-forwarding options.',
       },
       {
         question: 'How do I track my order?',

@@ -87,7 +87,7 @@ export function Footer() {
               {site.author.name}
             </a>
           </p>
-          <p className="mono footer__legal">Free &amp; open source · Prices in USD</p>
+          <p className="mono footer__legal">Free &amp; open source · Prices in PKR</p>
           <a href="#top" className="footer__back">
             Back to top ↑
           </a>
