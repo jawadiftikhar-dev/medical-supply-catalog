@@ -15,7 +15,10 @@ import { formatPrice } from '../lib/format';
 import { homePageLd } from '../lib/structuredData';
 
 const featured = products.filter((product) => product.featured).slice(0, 6);
-const heroProduct = products.find((product) => product.slug === 'stethoscope') ?? featured[0];
+const heroReels = [
+  featured.slice(0, 6),
+  products.filter((product) => !product.featured).slice(0, 6),
+];
 const productsIn = (slug) => products.filter((product) => product.category === slug);
 const findProduct = (slug, fallbackIndex = 0) =>
   products.find((product) => product.slug === slug) ?? products[fallbackIndex];
@@ -128,14 +131,24 @@ export function HomePage() {
             </div>
 
             <div className="hero__media" aria-hidden="true">
-              <div className="hero__card">
-                <span className="hero__card-price mono">{formatPrice(heroProduct.price)}</span>
-                <ProductImage product={heroProduct} eager sizes="(min-width: 1024px) 30vw, 80vw" />
-                <div className="hero__card-caption">
-                  <span className="hero__card-name">{heroProduct.name}</span>
-                  <span className="hero__card-sku">{heroProduct.sku}</span>
+              {heroReels.map((reel, reelIndex) => (
+                <div
+                  className={`hero__reel${reelIndex === 1 ? ' hero__reel--reverse' : ''}`}
+                  key={reelIndex}
+                >
+                  <div className="hero__reel-track">
+                    {[0, 1].map((copy) => (
+                      <div className="hero__reel-group" key={copy}>
+                        {reel.map((product) => (
+                          <figure className="hero__reel-item" key={`${copy}-${product.slug}`}>
+                            <ProductImage product={product} sizes="180px" />
+                          </figure>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
+              ))}
             </div>
           </div>
 
