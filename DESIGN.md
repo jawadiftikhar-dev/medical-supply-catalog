@@ -1,5 +1,5 @@
 # Design Direction — Medical Supply Catalog
-> **Revision (December 2026) - Dispensary Ledger.** The layout kept its structure, but the visual system moved off the reference-derived pastel lilac palette to a warmer, ownable identity: paper surfaces, pharmacy-green ink, sage/sand/clay accents, tighter radii, a two-tier index header, and a dispatch-log process section. Product imagery is generated for this project with Recraft V4.1 Flash V2 (see public/images/products/LICENSE.txt). Location and pricing are Pakistan-based (Lahore, PKR).
+> **Revision (December 2026) - Dispensary Ledger.** The layout kept its structure, but the visual system moved off the reference-derived pastel lilac palette to a warmer, ownable identity: paper surfaces, pharmacy-green ink, sage/sand/clay accents, tighter radii, a two-tier index header, and a dispatch-log process section. Product imagery was created by Jawad Iftikhar for this project (see ASSET-LICENSES.md). Location and pricing are Pakistan-based (Lahore, PKR).
 
 
 ## Brief

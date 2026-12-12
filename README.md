@@ -138,4 +138,4 @@ I build premium, fully integrated websites and web apps: storefronts, dashboards
 
 Designed and built by [Jawad Iftikhar](https://www.jawadiftikhar.com). Product data is illustrative demo content; the contact details point to the real supply desk in Lahore, Pakistan.
 
-The source code is released under the [MIT License](./LICENSE). The product images are generated artwork owned by this project and are **not** covered by the MIT license - see [`public/images/products/LICENSE.txt`](./public/images/products/LICENSE.txt).
+The source code is released under the [MIT License](./LICENSE). The product images are owned by this project and are **not** covered by the MIT license - see [`ASSET-LICENSES.md`](./ASSET-LICENSES.md) for every asset (images, icons, fonts) and its license.
