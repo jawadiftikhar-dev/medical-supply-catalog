@@ -9,7 +9,7 @@ export const site = {
   tagline: 'Clinical supplies, cataloged with care.',
   description:
     'A curated catalog of exam-room essentials, diagnostics, wound care, injection supplies, instruments, emergency gear, and hygiene products for clinics, practitioners, and home care.',
-  url: 'https://jawadiftikhar-dev.github.io/medical-supply-catalog/',
+  url: 'https://medical-supply.jawadiftikhar.com/',
   locale: 'en_PK',
   author: {
     name: 'Jawad Iftikhar',

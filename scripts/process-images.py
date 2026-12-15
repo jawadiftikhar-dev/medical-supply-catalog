@@ -2,7 +2,7 @@ import os
 from PIL import Image
 
 root = r"public\images\products"
-src = "assets/source-images"
+src = "../extras/medicalsupply-Catalog/source-images"
 slugs = []
 for name in os.listdir(src):
     stem, _ = os.path.splitext(name)

@@ -11,8 +11,8 @@ that applies to the source code of this project.
 You may not copy, redistribute, resell, or reuse these images outside this
 project without written permission.
 
-The original source files are kept outside the deployed site, in
-assets/source-images, and scripts/process-images.py produces the 480w and 960w
+The original source files are kept outside the deployed site, and
+scripts/process-images.py produces the 480w and 960w
 WebP versions used by the site.
 
 For the full list of assets and their licenses, see ASSET-LICENSES.md in the

@@ -2,7 +2,7 @@
 
 A free, open-source, multi-page medical supply storefront built with React 19 + Vite. Download it, customize it, and ship it.
 
-- **Live demo (GitHub Pages):** https://jawadiftikhar-dev.github.io/medical-supply-catalog/
+- **Live demo (GitHub Pages):** https://medical-supply.jawadiftikhar.com/
 - **Repository:** https://github.com/jawadiftikhar-dev/medical-supply-catalog
 - **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 

@@ -1,242 +1,254 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/catalog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/catalog</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/categories</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/categories</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/wishlist</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/kits</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/about</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/wishlist</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/contact</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/about</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/faq</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/contact</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/shipping-returns</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/faq</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/privacy</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/guide</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/terms</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/shipping-returns</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/nitrile-exam-gloves</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/privacy</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medical-supply.jawadiftikhar.com/terms</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medical-supply.jawadiftikhar.com/product/nitrile-exam-gloves</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/disposable-surgical-face-masks</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/disposable-surgical-face-masks</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/digital-infrared-thermometer</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/digital-infrared-thermometer</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/blood-pressure-monitor</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/blood-pressure-monitor</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/pulse-oximeter</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/pulse-oximeter</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/stethoscope</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/stethoscope</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/sterile-gauze-pads</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/sterile-gauze-pads</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/adhesive-bandages</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/adhesive-bandages</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/medical-tape</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/medical-tape</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/hydrogen-peroxide-3</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/hydrogen-peroxide-3</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/isopropyl-alcohol-70</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/isopropyl-alcohol-70</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/instant-cold-pack</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/instant-cold-pack</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/disposable-syringes-3ml</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/disposable-syringes-3ml</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/alcohol-prep-pads</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/alcohol-prep-pads</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/sharps-container</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/sharps-container</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/iv-catheter-22g</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/iv-catheter-22g</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/surgical-scissors</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/surgical-scissors</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/kelly-hemostat-forceps</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/kelly-hemostat-forceps</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/disposable-scalpel-10</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/disposable-scalpel-10</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/penlight</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/penlight</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/tourniquet</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/tourniquet</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/cpr-face-shield-keychain</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/cpr-face-shield-keychain</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/emergency-blanket</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/emergency-blanket</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/elastic-bandage</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/elastic-bandage</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/hand-sanitizer-gel-70</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/hand-sanitizer-gel-70</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/antiseptic-wipes</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/antiseptic-wipes</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/disposable-bed-pads</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/disposable-bed-pads</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/n95-respirator-mask</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/n95-respirator-mask</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/face-shield</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/face-shield</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://jawadiftikhar-dev.github.io/medical-supply-catalog/product/medical-waste-bags</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://medical-supply.jawadiftikhar.com/product/medical-waste-bags</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
