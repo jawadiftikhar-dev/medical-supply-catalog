@@ -9,7 +9,8 @@
     "build": "vite build && node scripts/postbuild.mjs",
     "lint": "oxlint",
     "test": "vitest run",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.1",

@@ -46,8 +46,8 @@ d.text((64, 470), "30 supplies  ·  8 categories  ·  wishlist, search & quotes"
        font=font(sans, 26), fill="#4a564f")
 
 # url pill
-d.rounded_rectangle((64, 520, 560, 574), radius=27, fill="#16211c")
-d.text((90, 534), "jawadiftikhar-dev.github.io", font=font(mono, 21), fill="#faf8f2")
+d.rounded_rectangle((64, 520, 620, 574), radius=27, fill="#16211c")
+d.text((90, 534), "medical-supply.jawadiftikhar.com", font=font(mono, 21), fill="#faf8f2")
 
 # product image card
 prod = Image.open("public/images/products/stethoscope-960.webp").convert("RGB")

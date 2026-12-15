@@ -1,5 +1,8 @@
 # Medical Supply Catalog
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/medical-supply-catalog/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/medical-supply-catalog).
+
 A free, open-source, multi-page medical supply storefront built with React 19 + Vite. Download it, customize it, and ship it.
 
 - **Live demo (GitHub Pages):** https://medical-supply.jawadiftikhar.com/
@@ -13,7 +16,7 @@ A free, open-source, multi-page medical supply storefront built with React 19 + 
 This project is free to download, use, and modify:
 
 - **Clone it:** `git clone https://github.com/jawadiftikhar-dev/medical-supply-catalog.git`
-- **Download a ZIP:** https://github.com/jawadiftikhar-dev/medical-supply-catalog/archive/refs/heads/main.zip
+- **Download a ZIP:** https://github.com/jawadiftikhar-dev/medical-supply-catalog
 - **Fork it:** https://github.com/jawadiftikhar-dev/medical-supply-catalog/fork
 
 There is no account, license fee, or sign-up. It ships with the full source code, 30 demo products, self-hosted fonts, and optimized product images.
@@ -139,3 +142,11 @@ I build premium, fully integrated websites and web apps: storefronts, dashboards
 Designed and built by [Jawad Iftikhar](https://www.jawadiftikhar.com). Product data is illustrative demo content; the contact details point to the real supply desk in Lahore, Pakistan.
 
 The source code is released under the [MIT License](./LICENSE). The product images are owned by this project and are **not** covered by the MIT license - see [`ASSET-LICENSES.md`](./ASSET-LICENSES.md) for every asset (images, icons, fonts) and its license.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Medical Supply Catalog and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.
