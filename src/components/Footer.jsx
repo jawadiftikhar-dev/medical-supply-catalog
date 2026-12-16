@@ -91,6 +91,7 @@ export function Footer() {
           <a href="#top" className="footer__back">
             Back to top ↑
           </a>
+                <a className="footer__back" href="https://docs.jawadiftikhar.com/docs/medical-supply.html">Documentation</a>
         </div>
       </div>
     </footer>

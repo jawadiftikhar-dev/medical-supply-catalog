@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/medical-supply-catalog/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/medical-supply-catalog).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/medical-supply.html](https://docs.jawadiftikhar.com/docs/medical-supply.html) - setup, customisation, deployment and connecting real data.
 
 A free, open-source, multi-page medical supply storefront built with React 19 + Vite. Download it, customize it, and ship it.
 
