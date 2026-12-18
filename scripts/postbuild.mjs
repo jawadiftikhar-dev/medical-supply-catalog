@@ -20,7 +20,6 @@ const staticRoutes = [
   '/catalog',
   '/categories',
   '/kits',
-  '/wishlist',
   '/about',
   '/contact',
   '/faq',
@@ -40,10 +39,6 @@ const staticMeta = {
     title: 'Categories',
     description:
       'Explore 8 supply categories: exam room, diagnostics, monitoring, wound care, injection supplies, instruments, emergency, and hygiene.',
-  },
-  '/wishlist': {
-    title: 'Wishlist',
-    description: 'Your saved medical supplies, kept in one place and ready to review or request.',
   },
   '/kits': {
     title: 'Starter kits',
@@ -130,29 +125,11 @@ function shellFor(route, meta) {
     .replace(/(<meta\s+name="twitter:description"\s+content=")[^"]*(")/, `$1${description}$2`);
 }
 
-for (const route of staticRoutes) {
-  if (route === '/') continue;
-  const meta = staticMeta[route];
-  const dir = path.join(dist, route);
-  await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, 'index.html'), shellFor(route, meta));
-}
-
-for (const product of products) {
-  const route = `/product/${product.slug}`;
-  const dir = path.join(dist, route);
-  await mkdir(dir, { recursive: true });
-  await writeFile(
-    path.join(dir, 'index.html'),
-    shellFor(route, { title: product.name, description: product.description })
-  );
-}
-
 const redirect = `<script>(function(){try{sessionStorage.setItem('spa:redirect',location.pathname+location.search+location.hash);}catch(e){}location.replace(${JSON.stringify(
   base
  )});})();</script>`;
 await writeFile(path.join(dist, '404.html'), index.replace('</head>', `${redirect}</head>`));
 
 console.log(
-  `postbuild: wrote sitemap.xml (${routes.length} routes), ${routes.length - 1} route shells and 404.html`
+  `postbuild: wrote sitemap.xml (${routes.length} routes) and 404.html (prerender writes route HTML)`
 );
