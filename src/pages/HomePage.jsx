@@ -94,7 +94,12 @@ export function HomePage() {
 
   return (
     <>
-      <Seo path="/" jsonLd={homePageLd()} />
+      <Seo
+        path="/"
+        title="Free Medical Supply Storefront Template"
+        description="A free, open-source medical supply catalog and storefront template built with React and Vite: 30 products, 8 categories, starter kits and a quote request flow."
+        jsonLd={homePageLd()}
+      />
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="shell hero__inner">
